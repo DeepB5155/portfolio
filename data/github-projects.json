@@ -2,6 +2,29 @@
   "owner": "DeepB5155",
   "projects": [
     {
+      "id": "Deep_Games",
+      "title": "Deep Games",
+      "description": "Multiplayer **Ludo**, **Isto (4 Cowries)**, and **Snakes & Ladders** web app for mobile and desktop browsers, powered by **Node.js + Express + Socket.IO** and **Stream Video** for live camera/audio calls.",
+      "url": "https://github.com/DeepB5155/Deep_Games",
+      "live": null,
+      "languages": [
+        "TypeScript",
+        "CSS",
+        "HTML"
+      ],
+      "langBytes": {
+        "TypeScript": 302565,
+        "CSS": 5124,
+        "HTML": 1280
+      },
+      "size": 308969,
+      "createdAt": "2026-12-03T16:21:11Z",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-12-03T16:31:23Z",
+      "cover": null
+    },
+    {
       "id": "RideO-FullStack-Mobility-Platform",
       "title": "RideO FullStack Mobility Platform",
       "description": "A high-performance, cross-platform ride-sharing ecosystem built with .NET 8 Microservices, React Native, and a dual-database architecture (PostgreSQL & MongoDB). Featuring the unique Antigravity Routing Engine for frictionless urban transit.",
